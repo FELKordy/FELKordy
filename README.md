@@ -1,5 +1,5 @@
 # 💫 About Me:
-currently a computer engineer at aast trying to improve my software skills and become a cybersecurity engineer 💻🛜
+Computer Engineering student exploring cybersecurity through penetration testing, Kali Linux tools, and research-driven projects, with a passion for building secure software solutions 💻🛜
 
 
 ## 🌐 Socials:
